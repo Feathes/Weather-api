@@ -1,0 +1,168 @@
+/* --- Global Styles & Air/Cool Palette --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Soft blue gradient background for an atmospheric feel */
+    background: linear-gradient(135deg, #a8dadc 0%, #457b9d 100%);
+    color: #1d3557; /* Dark blue text color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Main Container --- */
+.weather-container {
+    width: 90%;
+    max-width: 450px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.95); /* White, slightly translucent */
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* --- Search Area --- */
+.search-area {
+    display: flex;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 2px solid #a8dadc;
+    border-radius: 10px;
+    font-size: 1em;
+}
+
+.search-button {
+    padding: 12px 20px;
+    background-color: #1d3557;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #457b9d;
+}
+
+/* --- Weather Card Display --- */
+.weather-card {
+    padding: 20px 0;
+}
+
+.location-date h2 {
+    margin: 0;
+    font-size: 2em;
+    color: #1d3557;
+}
+
+.location-date .date {
+    margin: 5px 0 20px 0;
+    font-size: 0.9em;
+    color: #457b9d;
+}
+
+/* Temperature and Icon */
+.temp-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.weather-icon {
+    font-size: 4em;
+    margin-right: 15px;
+}
+
+.temperature {
+    font-size: 4.5em;
+    font-weight: 700;
+    line-height: 1;
+    color: #e63946; /* A contrasting color for temperature */
+}
+
+.description {
+    font-size: 1.5em;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: #1d3557;
+    border-bottom: 1px solid #f1faee;
+    padding-bottom: 15px;
+}
+
+/* Detailed Info Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns */
+    gap: 15px;
+    text-align: left;
+    padding: 0 10px;
+}
+
+.detail-item {
+    background-color: #f1faee; /* Lightest element background */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.detail-item .label {
+    margin: 0 0 5px 0;
+    font-size: 0.8em;
+    color: #457b9d;
+}
+
+.detail-item .value {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #1d3557;
+}
+
+/* --- Footer --- */
+footer {
+    margin-top: 25px;
+    font-size: 0.8em;
+    color: #457b9d;
+}
+
+/* --- 📱 Media Query for Responsiveness (Mobile) --- */
+@media (max-width: 400px) {
+    
+    .weather-container {
+        padding: 15px;
+        width: 100%;
+        border-radius: 0; /* Remove border-radius on smallest screens for full width */
+    }
+
+    /* Stack search elements */
+    .search-area {
+        flex-direction: column;
+    }
+    
+    .search-button {
+        width: 100%;
+    }
+
+    /* Reduce font size for small screens */
+    .temperature {
+        font-size: 4em;
+    }
+    
+    .details-grid {
+        grid-template-columns: 1fr; /* Single column on very small screens */
+    }
+}
+
+.loading{
+    display: none;
+}
